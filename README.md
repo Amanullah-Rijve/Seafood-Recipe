@@ -1,12 +1,9 @@
-# React + Vite
+#react #fetchapi
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+By this app we can easily find seafood recipe
+in the card section click on the card and see the description and bellow a youtube link that will give you your favorite recipe making video easily
+also there is a search bar that you can easily search by keyword
 
-Currently, two official plugins are available:
+I have used React js + Vite and fetch Api (open source free)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+It is a very basic app
