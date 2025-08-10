@@ -1,0 +1,159 @@
+/* Main container */
+.recipe-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 20px;
+  background: #f5f7fa;
+}
+
+/* Card styling */
+.recipe-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.recipe-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Image section */
+.card-img-container {
+  position: relative;
+}
+
+.card-img-container img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Category badge */
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #ff7043;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+/* Content section */
+.card-content {
+  padding: 15px;
+  text-align: center;
+}
+
+.card-content h2 {
+  font-size: 1.3rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* Button */
+.view-btn {
+  background: #ff7043;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.view-btn:hover {
+  background: #e85c2e;
+}
+
+/* Loading text */
+.loading-text {
+  font-size: 1.2rem;
+  color: #666;
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+/* Mobile adjustments */
+@media (max-width: 500px) {
+  .card-img-container img {
+    height: 180px;
+  }
+  .card-content h2 {
+    font-size: 1.1rem;
+  }
+}
+
+/* Search bar */
+.search-bar {
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+}
+.search-bar input {
+  padding: 8px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px 0 0 8px;
+  width: 250px;
+}
+.search-bar button {
+  padding: 8px 15px;
+  font-size: 1rem;
+  border: none;
+  background-color: #ff7043;
+  color: white;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+}
+.search-bar button:hover {
+  background-color: #e85c2e;
+}
+
+/* Modal styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.modal {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  overflow-y: auto;
+  max-height: 80vh;
+}
+.modal img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+.modal button {
+  background-color: #ff7043;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+.modal button:hover {
+  background-color: #e85c2e;
+}
